@@ -1,23 +1,33 @@
-</>Markdown
+# Failed Login Monitoring Tool
 
-Failed Login Monitoring Script
+## Overview
 
-  Overview
 This is a beginner SOC Analyst project that analyses Linux authentication logs and detects failed login attempts.
- 
-  What it does
-- Reads an 'auth.log' file
+
+## What It Does
+
+- Reads an auth.log file
 - Counts failed login attempts
 - Extracts source IP addresses
-- Raises an alert if failed attempts are more than 5
+- Raises an alert if failed attempts exceed a threshold
 
-  Skills Practiced
-- Linux terminal
-- Python scripting
-- LOg analysis
-- Basic SOC alert logic
-- Brute-force attack detection
+## Skills Practiced
 
-  Run the Script
-```bash
-python3 failed_login_monitor.py
+- Linux Terminal
+- Python Scripting
+- Log Analysis
+- Basic SOC Alert Logic
+- Brute-Force Attack Detection
+
+## Technologies Used
+
+- Python
+- Ubuntu Linux
+- Git
+- GitHub
+- VirtualBox
+
+## Author
+
+Vaishnavi Bandiwar
+MSc Cyber Security GraduateMarkdown
