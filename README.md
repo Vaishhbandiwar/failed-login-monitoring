@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a beginner SOC Analyst project that analyses Linux authentication logs and detects failed login attempts.
+This project is a beginner-friendly Security Operations Centre (SOC) monitoring tool developed in Python. It analyzes Linux authentication logs, detects failed login attempts, extracts source IP addresses, and generates alerts when suspicious activity exceeds a defined threshold. 
 
 ## What It Does
 
@@ -13,19 +13,30 @@ This is a beginner SOC Analyst project that analyses Linux authentication logs a
 
 ## Skills Practiced
 
-- Linux Terminal
+- Linux Log Analysis
 - Python Scripting
-- Log Analysis
-- Basic SOC Alert Logic
+- Threat Detection
+- Security Monitoring
+- SOC Analyst Fundamentals
 - Brute-Force Attack Detection
 
 ## Technologies Used
 
 - Python
-- Ubuntu Linux
+- Linux
 - Git
 - GitHub
 - VirtualBox
+
+## How to Run
+
+1. Open a Linux terminal
+2. Navigate to the project directory
+3. Run the script:
+
+```bash
+python3 failed_login_monitor.py
+```
 
 ## Sample Output
 
