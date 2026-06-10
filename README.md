@@ -37,7 +37,18 @@ Source IP addresses:
 192.168.1.15
 
 ALERT: Possible brute-force attack detected!
-```  
+```
+## Demo
+
+![Failed Login Monitor Demo](Screenshot%20.png)
+
+## Future Improvements
+
+- Detect top offending IP addresses
+- Export results to CSV
+- Send email alerts for suspicious activity
+- Visualize failed login attempts with charts
+- Integrate with SIEM platforms such as Splunk or ELK
 
 ## Author
 
