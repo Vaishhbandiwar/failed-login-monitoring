@@ -30,7 +30,7 @@ This is a beginner SOC Analyst project that analyses Linux authentication logs a
 ## Sample Output
 
 ```text
-Failed login attempts detected: 7
+Failed login attempts detected: 6
 
 Source IP addresses:
 192.168.1.10
