@@ -27,7 +27,24 @@ This is a beginner SOC Analyst project that analyses Linux authentication logs a
 - GitHub
 - VirtualBox
 
+## Sample Output
+
+```text
+Failed login attempts detected: 7
+
+Source IP addresses:
+192.168.1.10
+192.168.1.15
+
+ALERT: Possible brute-force attack detected!
+```  
+
 ## Author
 
-Vaishnavi Bandiwar
-MSc Cyber Security GraduateMarkdown
+**Vaishnavi Bandiwar**
+
+MSc Cyber Security Graduate | University of Roehampton, London
+
+GitHub: https://github.com/Vaishhbandiwar
+
+LinkedIn: https://www.linkedin.com/in/vaishnavi-bandiwar/
